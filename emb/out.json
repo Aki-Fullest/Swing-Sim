@@ -1,0 +1,13 @@
+{
+  "current_floor": 1,
+  "moving": "IDLE",
+  "load_kg": 0,
+  "door_open": false
+}
+
+{
+  "current_floor": 8,
+  "moving": "IDLE",
+  "load_kg": 550,
+  "door_open": false
+}
